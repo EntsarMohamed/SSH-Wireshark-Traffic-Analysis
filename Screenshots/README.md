@@ -25,7 +25,7 @@ The analysis is based on the provided packet capture screenshots.
   Total Captured Packets   139
   Client Software          OpenSSH 7.6p1
   Server Software          OpenSSH 8.3
-  Network Interface        Loopback (lo)
+  Network Interface        Loopback 
 
 **Observation:**
 
