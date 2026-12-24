@@ -13,19 +13,27 @@ the session is successfully established and terminated.
 The analysis is based on the provided packet capture screenshots.
 
 ## 2. Capture Overview
+Field                 Observed Value 
+------                ------------
+Protocol              SSHv2 
 
-  Field                    Observed Value
-  ------------------------ ----------------
-  Protocol                 SSHv2
-  Transport Protocol       TCP
-  Source IP                127.0.0.1
-  Destination IP           127.0.0.1
-  Client Port              58530
-  Server Port              29418
-  Total Captured Packets   139
-  Client Software          OpenSSH 7.6p1
-  Server Software          OpenSSH 8.3
-  Network Interface        Loopback 
+Transport Protocol    TCP 
+
+Source IP             127.0.0.1 
+
+Destination IP        127.0.0.1 
+
+Client Port           58530 
+
+Server Port           29418 
+
+Total Captured Packets 139 
+
+Client Software       OpenSSH 7.6p1 
+
+Server Software       OpenSSH 8.3 
+
+Network Interface     Loopback 
 
 **Observation:**
 
